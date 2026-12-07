@@ -4,7 +4,7 @@ Modpack público de **rendimiento para Minecraft Java 1.20.1 + Forge**, diseñad
 
 ## Instalación
 
-El archivo `modrinth.index.json` permite construir un `.mrpack` con un launcher compatible con Modrinth. El pack requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**.
+Descarga el archivo [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete físico contiene los 32 JAR, incluidos **VoidEngine**, **KubeJS**, **Architectury API** y **Rhino**. También se conserva `modrinth.index.json` como manifiesto reproducible. El pack requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**.
 
 Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marcados como `server` no deben copiarse al cliente. El manifiesto ya declara estas restricciones mediante `env.client` y `env.server`.
 
