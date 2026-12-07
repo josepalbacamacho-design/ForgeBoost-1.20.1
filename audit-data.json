@@ -1,0 +1,360 @@
+[
+  {
+    "name": "Embeddium",
+    "slug": "embeddium",
+    "version": "0.3.31+mc1.20.1",
+    "version_id": "UTbfe5d1",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/embeddium",
+    "dependencies": [
+      [
+        "S1tndFDa",
+        "incompatible"
+      ],
+      [
+        "4ZqxOvjD",
+        "incompatible"
+      ]
+    ]
+  },
+  {
+    "name": "TexTrue's Embeddium Options",
+    "slug": "textrues-embeddium-options",
+    "version": "0.1.5+mc1.20.1",
+    "version_id": "r66v9j9a",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/textrues-embeddium-options",
+    "dependencies": [
+      [
+        "sk9rgfiA",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "Oculus",
+    "slug": "oculus",
+    "version": "1.20.1-1.8.0",
+    "version_id": "iQ1SwGc3",
+    "side": "client",
+    "required": "optional",
+    "url": "https://modrinth.com/mod/oculus",
+    "dependencies": [
+      [
+        "sk9rgfiA",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "GGTU",
+    "slug": "ggtu",
+    "version": "1.2.4+mc1.20.1",
+    "version_id": "n9K43vEy",
+    "side": "client",
+    "required": "optional",
+    "url": "https://modrinth.com/mod/ggtu",
+    "dependencies": [
+      [
+        "GchcoXML",
+        "required"
+      ],
+      [
+        "sk9rgfiA",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "ModernFix",
+    "slug": "modernfix",
+    "version": "5.28.9+mc1.20.1",
+    "version_id": "bN1zN6sT",
+    "side": "both",
+    "required": "required",
+    "url": "https://modrinth.com/mod/modernfix",
+    "dependencies": []
+  },
+  {
+    "name": "FerriteCore",
+    "slug": "ferrite-core",
+    "version": "6.0.1",
+    "version_id": "DG5Fn9Sz",
+    "side": "both",
+    "required": "required",
+    "url": "https://modrinth.com/mod/ferrite-core",
+    "dependencies": []
+  },
+  {
+    "name": "BadOptimizations",
+    "slug": "badoptimizations",
+    "version": "3.0.1",
+    "version_id": "o0bSalN4",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/badoptimizations",
+    "dependencies": []
+  },
+  {
+    "name": "Radium",
+    "slug": "radium",
+    "version": "0.12.4",
+    "version_id": "n947JjJH",
+    "side": "server",
+    "required": "required",
+    "url": "https://modrinth.com/mod/radium",
+    "dependencies": [
+      [
+        "qa2H4BS9",
+        "incompatible"
+      ]
+    ]
+  },
+  {
+    "name": "Clumps",
+    "slug": "clumps",
+    "version": "12.0.0.4",
+    "version_id": "nAHGB5ls",
+    "side": "both",
+    "required": "required",
+    "url": "https://modrinth.com/mod/clumps",
+    "dependencies": []
+  },
+  {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "version": "forge-mc1.20-1.7.0",
+    "version_id": "kC6SY4Zp",
+    "side": "server",
+    "required": "required",
+    "url": "https://modrinth.com/mod/alternate-current",
+    "dependencies": []
+  },
+  {
+    "name": "FastFurnace",
+    "slug": "fastfurnace",
+    "version": "8.0.2",
+    "version_id": "EYjcGdw1",
+    "side": "both",
+    "required": "required",
+    "url": "https://modrinth.com/mod/fastfurnace",
+    "dependencies": [
+      [
+        "tCkE8p2N",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "FastWorkbench",
+    "slug": "fastworkbench",
+    "version": "8.0.4",
+    "version_id": "ymC5ORfn",
+    "side": "both",
+    "required": "required",
+    "url": "https://modrinth.com/mod/fastworkbench",
+    "dependencies": [
+      [
+        "tCkE8p2N",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "Placebo",
+    "slug": "placebo",
+    "version": "8.6.3",
+    "version_id": "6SkuAGoz",
+    "side": "both",
+    "required": "required",
+    "url": "https://modrinth.com/mod/placebo",
+    "dependencies": []
+  },
+  {
+    "name": "Packet Fixer",
+    "slug": "packet-fixer",
+    "version": "3.3.2",
+    "version_id": "9F4NGhGR",
+    "side": "both",
+    "required": "required",
+    "url": "https://modrinth.com/mod/packet-fixer",
+    "dependencies": []
+  },
+  {
+    "name": "ImmediatelyFast",
+    "slug": "immediatelyfast",
+    "version": "1.5.5+1.20.4-forge",
+    "version_id": "rvsLEEZU",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/immediatelyfast",
+    "dependencies": []
+  },
+  {
+    "name": "Dynamic FPS",
+    "slug": "dynamic-fps",
+    "version": "3.11.4",
+    "version_id": "EjdIWWqG",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/dynamic-fps",
+    "dependencies": [
+      [
+        "9s6osm5g",
+        "optional"
+      ]
+    ]
+  },
+  {
+    "name": "Ksyxis",
+    "slug": "ksyxis",
+    "version": "1.4.6",
+    "version_id": "kzLBJQLn",
+    "side": "server",
+    "required": "optional",
+    "url": "https://modrinth.com/mod/ksyxis",
+    "dependencies": []
+  },
+  {
+    "name": "Cull Leaves",
+    "slug": "cull-leaves",
+    "version": "4.1.1+1.20.1-forge",
+    "version_id": "yFZM1Bsc",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/cull-leaves",
+    "dependencies": [
+      [
+        "codAaoxh",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "MidnightLib",
+    "slug": "midnightlib",
+    "version": "1.9.2+1.20.1-forge",
+    "version_id": "EVVb5nP3",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/midnightlib",
+    "dependencies": []
+  },
+  {
+    "name": "Let Me Despawn",
+    "slug": "lmd",
+    "version": "1.26.11.1",
+    "version_id": "rNM9DINj",
+    "side": "server",
+    "required": "required",
+    "url": "https://modrinth.com/mod/lmd",
+    "dependencies": [
+      [
+        "Gi02250Z",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "Almanac",
+    "slug": "almanac",
+    "version": "1.26.11.1",
+    "version_id": "7h7oaMZz",
+    "side": "server",
+    "required": "required",
+    "url": "https://modrinth.com/mod/almanac",
+    "dependencies": [
+      [
+        "7C0Yf4dy",
+        "embedded"
+      ]
+    ]
+  },
+  {
+    "name": "Mobtimizations - Entity Performance Fixes",
+    "slug": "mobtimizations",
+    "version": "1.20.1-1.0.0",
+    "version_id": "mEhoYk0d",
+    "side": "both",
+    "required": "optional",
+    "url": "https://modrinth.com/mod/mobtimizations",
+    "dependencies": [
+      [
+        "rLLJ1OZM",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "CoroUtil",
+    "slug": "coroutil",
+    "version": "1.20.1-1.3.7",
+    "version_id": "6rPDKAT8",
+    "side": "both",
+    "required": "optional",
+    "url": "https://modrinth.com/mod/coroutil",
+    "dependencies": []
+  },
+  {
+    "name": "Remove Reloading Screen",
+    "slug": "rrls",
+    "version": "4.0.6.1+mc1.20.1-forge",
+    "version_id": "DMHJY7vL",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/rrls",
+    "dependencies": [
+      [
+        "VbyJLvvb",
+        "optional"
+      ]
+    ]
+  },
+  {
+    "name": "Cloth Config API",
+    "slug": "cloth-config",
+    "version": "11.1.136+forge",
+    "version_id": "t8TXrZvZ",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/cloth-config",
+    "dependencies": []
+  },
+  {
+    "name": "BetterF3",
+    "slug": "betterf3",
+    "version": "7.0.2",
+    "version_id": "xo6HmgWj",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/betterf3",
+    "dependencies": [
+      [
+        "9s6osm5g",
+        "required"
+      ]
+    ]
+  },
+  {
+    "name": "Kotlin for Forge",
+    "slug": "kotlin-for-forge",
+    "version": "4.12.0",
+    "version_id": "Zsh14XeQ",
+    "side": "both",
+    "required": "optional",
+    "url": "https://modrinth.com/mod/kotlin-for-forge",
+    "dependencies": []
+  },
+  {
+    "name": "Entity Culling",
+    "slug": "entityculling",
+    "version": "1.12.2",
+    "version_id": "emm9vBGn",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/entityculling",
+    "dependencies": []
+  }
+]
