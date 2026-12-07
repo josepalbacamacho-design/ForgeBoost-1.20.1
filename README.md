@@ -14,6 +14,7 @@ Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marc
 - **Memoria y carga:** ModernFix y FerriteCore. AllTheLeaks queda como complemento externo recomendado.
 - **Servidor/TPS:** Radium, Alternate Current, Clumps, FastFurnace, FastWorkbench, Mobtimizations, Let Me Despawn, Ksyxis y Packet Fixer.
 - **Compatibilidad:** Placebo, MidnightLib, Almanac, CoroUtil, Cloth Config API y Kotlin for Forge según el mod que los necesite.
+- **Dependencias de VoidEngine:** KubeJS, Architectury API y Rhino se incluyen obligatoriamente en el cliente.
 - **Shaders opcionales:** Oculus + GGTU. Se basan en Embeddium y solo se instalan en el cliente.
 
 ## Decisiones de compatibilidad

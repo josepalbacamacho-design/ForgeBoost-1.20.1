@@ -13,7 +13,7 @@
 | Cull Leaves | Renderizado eficiente de hojas | MidnightLib |
 | BetterF3 | HUD F3 configurable | Cloth Config API |
 | Remove Reloading Screen | Evita pantalla de recarga innecesaria | Solo cliente |
-| VoidEngine | Optimización experimental de motor para hardware antiguo | Solo cliente; probar por separado por posible solapamiento con otras optimizaciones |
+| VoidEngine | Optimización experimental de motor para hardware antiguo | Solo cliente; requiere KubeJS, Architectury API y Rhino; probar por separado por posible solapamiento |
 | Oculus (opcional) | Shaders | Embeddium; solo cliente |
 | GGTU (opcional) | Upscaling/frame generation con shaders | Embeddium + Oculus; solo cliente |
 
@@ -46,6 +46,7 @@
 - **Cloth Config API:** necesaria para BetterF3; también es opcional para otros mods.
 - **Kotlin for Forge:** incluida como dependencia opcional de compatibilidad para mods Kotlin; no es necesaria para todo el núcleo.
 - **MidnightLib:** necesaria para Cull Leaves.
+- **VoidEngine:** requiere obligatoriamente **KubeJS 2001.6.5-build.26**, **Architectury API 9.2.14** y **Rhino 2001.2.3-build.10** en el cliente.
 
 ## Fuera por conflicto o falta de verificación
 
