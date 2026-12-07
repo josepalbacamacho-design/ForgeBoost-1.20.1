@@ -10,7 +10,7 @@ Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marc
 
 ## Núcleo incluido
 
-- **Cliente/FPS:** Embeddium, TexTrue's Embeddium Options, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, BadOptimizations, BetterF3 y Remove Reloading Screen.
+- **Cliente/FPS:** Embeddium, TexTrue's Embeddium Options, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, BadOptimizations, BetterF3, Remove Reloading Screen y VoidEngine.
 - **Memoria y carga:** ModernFix y FerriteCore. AllTheLeaks queda como complemento externo recomendado.
 - **Servidor/TPS:** Radium, Alternate Current, Clumps, FastFurnace, FastWorkbench, Mobtimizations, Let Me Despawn, Ksyxis y Packet Fixer.
 - **Compatibilidad:** Placebo, MidnightLib, Almanac, CoroUtil, Cloth Config API y Kotlin for Forge según el mod que los necesite.
@@ -30,7 +30,7 @@ Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marc
 
 ## Mods examinados pero no incluidos en el núcleo
 
-**Noisium/NoisiumForked**, **Monkism Accelerated** y algunas variantes de **VoidEngine** no se incluyen en el manifiesto base porque no pude verificar un archivo Forge 1.20.1 estable y claramente mantenido en la fuente consultada. **Adaptive Optimization** y **AllTheLeaks** tienen archivos Forge 1.20.1 en CurseForge; sus enlaces y dependencias están documentados en `EXTERNAL-MODS.md`, mientras Adaptive Optimization se mantiene fuera del núcleo hasta hacer una prueba de regresión con el pack completo.
+**Noisium/NoisiumForked** y **Monkism Accelerated** no se incluyen todavía porque no pude verificar un archivo oficial descargable y sus dependencias. **VoidEngine** sí se añadió al manifiesto como mod de cliente con su archivo Forge 1.20.1 oficial. **Adaptive Optimization** y **AllTheLeaks** tienen archivos Forge 1.20.1 en CurseForge; sus enlaces y dependencias están documentados en `EXTERNAL-MODS.md`, mientras Adaptive Optimization se mantiene fuera del núcleo hasta hacer una prueba de regresión con el pack completo.
 
 ## Pruebas recomendadas
 

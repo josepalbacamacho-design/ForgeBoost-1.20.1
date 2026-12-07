@@ -13,6 +13,7 @@
 | Cull Leaves | Renderizado eficiente de hojas | MidnightLib |
 | BetterF3 | HUD F3 configurable | Cloth Config API |
 | Remove Reloading Screen | Evita pantalla de recarga innecesaria | Solo cliente |
+| VoidEngine | Optimización experimental de motor para hardware antiguo | Solo cliente; probar por separado por posible solapamiento con otras optimizaciones |
 | Oculus (opcional) | Shaders | Embeddium; solo cliente |
 | GGTU (opcional) | Upscaling/frame generation con shaders | Embeddium + Oculus; solo cliente |
 
@@ -51,4 +52,5 @@
 - Sodium Extra y Reese's Sodium Options: pertenecen al ecosistema Sodium y no tienen build Forge 1.20.1 válida para este pack.
 - Rubidium y OptiFine: no se combinan con Embeddium.
 - Canary: no se combina con Radium.
-- NoisiumForked, Monkism Accelerated y VoidEngine: no se incluyen sin una build Forge 1.20.1 estable verificada.
+- NoisiumForked y Monkism Accelerated: no se incluyen sin una build Forge 1.20.1 oficial y verificable.
+- VoidEngine sí está incluido, pero debe probarse en aislamiento porque es una optimización experimental y puede solaparse con otros mods de cliente.

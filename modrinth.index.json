@@ -424,6 +424,21 @@
         "client": "required",
         "server": "unsupported"
       }
+    },
+    {
+      "path": "mods/VoidEngine_v2.0.jar",
+      "hashes": {
+        "sha512": "767f7a20607e6dc4e8b31fc8bc43d583239b7046de954dbdecd070e232aa8718e326fa45808f100e92fc941782f9d183acbceb150db7411358c962d1751fde64",
+        "sha1": "205e9807cdca0c2af84809e857dc4e2615c8dcac"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/8407/651/tg.jar"
+      ],
+      "fileSize": 342532,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
     }
   ],
   "dependencies": {
