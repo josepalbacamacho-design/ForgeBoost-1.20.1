@@ -28,8 +28,6 @@
 | FastWorkbench | Optimiza mesas de trabajo | Placebo |
 | Placebo | Biblioteca para los dos mods anteriores | Dependencia |
 | Packet Fixer | Corrige paquetes demasiado grandes | Validar con el servidor concreto |
-| Mobtimizations (opcional) | Reduce coste de IA de entidades | CoroUtil; probar con mods que alteren IA |
-| CoroUtil (opcional) | Biblioteca de Mobtimizations | Dependencia |
 
 ## Solo servidor
 
