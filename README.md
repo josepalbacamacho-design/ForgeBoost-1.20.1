@@ -4,16 +4,16 @@ Modpack público de **rendimiento para Minecraft Java 1.20.1 + Forge**, diseñad
 
 ## Instalación
 
-Descarga el archivo [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete físico contiene los 30 JAR, incluidos **VoidEngine**, **KubeJS**, **Architectury API** y **Rhino**. También se conserva `modrinth.index.json` como manifiesto reproducible. El pack requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**.
+Descarga el archivo [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete físico contiene los 28 JAR, incluidos **VoidEngine**, **KubeJS**, **Architectury API** y **Rhino**. También se conserva `modrinth.index.json` como manifiesto reproducible. El pack requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**.
 
 Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marcados como `server` no deben copiarse al cliente. El manifiesto ya declara estas restricciones mediante `env.client` y `env.server`.
 
 ## Núcleo incluido
 
-- **Cliente/FPS:** Embeddium, TexTrue's Embeddium Options, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, BadOptimizations, BetterF3, Remove Reloading Screen y VoidEngine.
+- **Cliente/FPS:** Embeddium, TexTrue's Embeddium Options, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, BadOptimizations, Remove Reloading Screen y VoidEngine.
 - **Memoria y carga:** ModernFix y FerriteCore. AllTheLeaks queda como complemento externo recomendado.
 - **Servidor/TPS:** Radium, Alternate Current, Clumps, FastFurnace, FastWorkbench, Let Me Despawn, Ksyxis y Packet Fixer.
-- **Compatibilidad:** Placebo, MidnightLib, Almanac, Cloth Config API y Kotlin for Forge según el mod que los necesite.
+- **Compatibilidad:** Placebo, MidnightLib, Almanac y Kotlin for Forge según el mod que los necesite.
 - **Dependencias de VoidEngine:** KubeJS, Architectury API y Rhino se incluyen obligatoriamente en el cliente.
 - **Shaders opcionales:** Oculus + GGTU. Se basan en Embeddium y solo se instalan en el cliente.
 
@@ -26,7 +26,6 @@ Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marc
 - **FastFurnace** y **FastWorkbench** requieren **Placebo**.
 - **Cull Leaves** requiere **MidnightLib**.
 - **Let Me Despawn** requiere **Almanac**.
-- **BetterF3** requiere **Cloth Config API**.
 
 ## Mods examinados pero no incluidos en el núcleo
 

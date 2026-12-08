@@ -336,36 +336,6 @@
       }
     },
     {
-      "path": "mods/cloth-config-11.1.136-forge.jar",
-      "hashes": {
-        "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef",
-        "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar"
-      ],
-      "fileSize": 1181413,
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      }
-    },
-    {
-      "path": "mods/BetterF3-7.0.2-Forge-1.20.1.jar",
-      "hashes": {
-        "sha512": "e88ce04d601a5953de909edaabb49dad9eea2c3a9ccccb1247fd041554b30794d4d4c315be065c90b1017cbd798199e644fe8d905125f4c431ddb8eaf170dd15",
-        "sha1": "b65cba59e87dc6c6d1aa9c47f09b9996b4e5075d"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/8shC1gFX/versions/xo6HmgWj/BetterF3-7.0.2-Forge-1.20.1.jar"
-      ],
-      "fileSize": 468517,
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      }
-    },
-    {
       "path": "mods/kotlinforforge-4.12.0-all.jar",
       "hashes": {
         "sha512": "767f40030ed4b370a3838fa65ae1b79974f31979342fff7cc834a0d5f39eb28612642519352ff2a1dd5226ce1f745f8b3156ee3625ffde01219137d064c1ee40",

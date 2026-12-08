@@ -288,31 +288,6 @@
     ]
   },
   {
-    "name": "Cloth Config API",
-    "slug": "cloth-config",
-    "version": "11.1.136+forge",
-    "version_id": "t8TXrZvZ",
-    "side": "client",
-    "required": "required",
-    "url": "https://modrinth.com/mod/cloth-config",
-    "dependencies": []
-  },
-  {
-    "name": "BetterF3",
-    "slug": "betterf3",
-    "version": "7.0.2",
-    "version_id": "xo6HmgWj",
-    "side": "client",
-    "required": "required",
-    "url": "https://modrinth.com/mod/betterf3",
-    "dependencies": [
-      [
-        "9s6osm5g",
-        "required"
-      ]
-    ]
-  },
-  {
     "name": "Kotlin for Forge",
     "slug": "kotlin-for-forge",
     "version": "4.12.0",
