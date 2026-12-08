@@ -12,7 +12,7 @@
 | BadOptimizations | Ajustes generales de cliente | Solo cliente |
 | Cull Leaves | Renderizado eficiente de hojas | MidnightLib |
 | Remove Reloading Screen | Evita pantalla de recarga innecesaria | Solo cliente |
-| VoidEngine | Optimización experimental de motor para hardware antiguo | Solo cliente; requiere KubeJS, Architectury API y Rhino; probar por separado por posible solapamiento |
+| Saturn | Optimización de memoria y reducción de asignaciones | Cliente y servidor |
 | Oculus (opcional) | Shaders | Embeddium; solo cliente |
 | GGTU (opcional) | Upscaling/frame generation con shaders | Embeddium + Oculus; solo cliente |
 
@@ -33,6 +33,7 @@
 | Mod | Función | Dependencias / notas |
 |---|---|---|
 | Radium | Optimización de lógica/ticks | No combinar con Canary |
+| AI Improvements | Optimiza la IA y reduce coste de entidades | Solo servidor; también funciona en singleplayer |
 | Alternate Current | Optimiza redstone | Servidor |
 | Let Me Despawn | Reduce entidades persistentes innecesarias | Almanac |
 | Almanac | Biblioteca de Let Me Despawn | Dependencia |
@@ -42,7 +43,6 @@
 
 - **Kotlin for Forge:** incluida como dependencia opcional de compatibilidad para mods Kotlin; no es necesaria para todo el núcleo.
 - **MidnightLib:** necesaria para Cull Leaves.
-- **VoidEngine:** requiere obligatoriamente **KubeJS 2001.6.5-build.26**, **Architectury API 9.2.14** y **Rhino 2001.2.3-build.10** en el cliente.
 
 ## Fuera por conflicto o falta de verificación
 
@@ -50,4 +50,4 @@
 - Rubidium y OptiFine: no se combinan con Embeddium.
 - Canary: no se combina con Radium.
 - NoisiumForked y Monkism Accelerated: no se incluyen sin una build Forge 1.20.1 oficial y verificable.
-- VoidEngine sí está incluido, pero debe probarse en aislamiento porque es una optimización experimental y puede solaparse con otros mods de cliente.
+- VoidEngine, KubeJS, Architectury API y Rhino fueron retirados del pack.

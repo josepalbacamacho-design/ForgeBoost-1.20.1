@@ -366,63 +366,33 @@
       }
     },
     {
-      "path": "mods/VoidEngine_v2.0.jar",
+      "path": "mods/AI-Improvements-1.20-0.5.2.jar",
       "hashes": {
-        "sha512": "767f7a20607e6dc4e8b31fc8bc43d583239b7046de954dbdecd070e232aa8718e326fa45808f100e92fc941782f9d183acbceb150db7411358c962d1751fde64",
-        "sha1": "205e9807cdca0c2af84809e857dc4e2615c8dcac"
+        "sha512": "eb932308aceb30f5157e967f1bd4b57eb1a1b2093886cbfaef6524b780337b8b0e2bd41c5103694c3a275827ceb7d63e7c55637a7a46f8e21f0a6770346b757d",
+        "sha1": "11ad483d1fd1f7ebd84b4940b1dc0926b3e9daa8"
       },
       "downloads": [
-        "https://mediafilez.forgecdn.net/files/8407/651/tg.jar"
+        "https://cdn.modrinth.com/data/DSVgwcji/versions/eJihmpNQ/AI-Improvements-1.20-0.5.2.jar"
       ],
-      "fileSize": 342532,
+      "fileSize": 29553,
       "env": {
-        "client": "required",
-        "server": "unsupported"
+        "client": "unsupported",
+        "server": "required"
       }
     },
     {
-      "path": "mods/kubejs-forge-2001.6.5-build.26.jar",
+      "path": "mods/saturn-mc1.20.1-0.1.3.jar",
       "hashes": {
-        "sha512": "71ef9e5eb5f3bead86b635b42ad305d075c6487e631217b281d938193dcdc5fe0ff6bae8c86dd4e069726223a66e8690c0610f736c5a62910f60fd80edd575c1",
-        "sha1": "8b0cc9797d4ed00fd2d1002d58960af8b32012ae"
+        "sha512": "8b4b9a69e7b55df8148e83a6d17ef381b9c412d8730d0068974bd48bbdae1a1a43837a5307471bc5dd2b41d3aa821d73c8683a3f480a9d987b2cf0969aa178cc",
+        "sha1": "ad93f99d46714c46aaa6a4409aeca506e9fcac99"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/umyGl7zF/versions/hVR2xUSr/kubejs-forge-2001.6.5-build.26.jar"
+        "https://cdn.modrinth.com/data/2eT495vq/versions/Yx85DYaG/saturn-mc1.20.1-0.1.3.jar"
       ],
-      "fileSize": 1658792,
+      "fileSize": 92319,
       "env": {
         "client": "required",
-        "server": "unsupported"
-      }
-    },
-    {
-      "path": "mods/architectury-9.2.14-forge.jar",
-      "hashes": {
-        "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7",
-        "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
-      ],
-      "fileSize": 580602,
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      }
-    },
-    {
-      "path": "mods/rhino-forge-2001.2.3-build.10.jar",
-      "hashes": {
-        "sha512": "4eb6a635f3eff3baa158539bd55344421cf69b15e28f7da8bf55f370a11c071f3525063a6f81b67fbfca550ad8aaab7e6208df87f65ca6ed2851edd46f032b58",
-        "sha1": "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar"
-      ],
-      "fileSize": 1798244,
-      "env": {
-        "client": "required",
-        "server": "unsupported"
+        "server": "required"
       }
     }
   ],

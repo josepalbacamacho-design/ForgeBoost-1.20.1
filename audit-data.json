@@ -306,5 +306,34 @@
     "required": "required",
     "url": "https://modrinth.com/mod/entityculling",
     "dependencies": []
+  },
+  {
+    "name": "AI Improvements: Performance Tuning",
+    "slug": "ai-improvements",
+    "version": "0.5.2",
+    "version_id": "eJihmpNQ",
+    "side": "server",
+    "required": "required",
+    "url": "https://modrinth.com/mod/ai-improvements",
+    "dependencies": []
+  },
+  {
+    "name": "Saturn",
+    "slug": "saturn",
+    "version": "mc1.20.1-0.1.3",
+    "version_id": "Yx85DYaG",
+    "side": "both",
+    "required": "required",
+    "url": "https://modrinth.com/mod/saturn",
+    "dependencies": [
+      [
+        "qa2H4BS9",
+        "optional"
+      ],
+      [
+        "I2K4u1Q7",
+        "optional"
+      ]
+    ]
   }
 ]
