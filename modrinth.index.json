@@ -313,6 +313,66 @@
         "client": "required",
         "server": "unsupported"
       }
+    },
+    {
+      "path": "mods/optiload-1.5.15-forge-47.4.22-1.20.1.jar",
+      "hashes": {
+        "sha512": "e50b5899e51d9f7ba72fdcd00836ad49bc467c96dbc04e644e50b7f2fce1e24e86120b46d31cf746d4773a34545b4d22fba24a99b7dfc725317f906215d5fbb8",
+        "sha1": "1aac86e72707b44108a92681b89e2ecb9c72d85c"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9933/935/optiload-1.5.15-forge-47.4.22-1.20.1.jar"
+      ],
+      "fileSize": 195281,
+      "env": {
+        "client": "required",
+        "server": "required"
+      }
+    },
+    {
+      "path": "mods/OptiCore.1.0.0.Forge.1.20.1.jar",
+      "hashes": {
+        "sha512": "9de1a636c80b688c36ed8d69091f619407ad7ea248dfbc932079e9645303c139f87b725ac37785d7af7db5c9ec16907b2d39bfe2ea7548bd315ace6937d15434",
+        "sha1": "9e0faa2faf1941c3f678d408e680810213da809b"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9807/640/OptiCore.1.0.0.Forge.1.20.1.jar"
+      ],
+      "fileSize": 442905,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/Shadowlod-1.0.0.jar",
+      "hashes": {
+        "sha512": "8e08b0eb992daa56a7c157ba694401692dc4104921e0a6aef3b1c7b8e7c13dc36101c5c9505868634239b9a4d542d5db42f144fd7f197420e420c71503abf630",
+        "sha1": "35cde262bf12b473333bfa759acefe0217dc05e3"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9262/635/shadowlod-1.0.0.jar"
+      ],
+      "fileSize": 104079,
+      "env": {
+        "client": "required",
+        "server": "required"
+      }
+    },
+    {
+      "path": "mods/retroiris-1.0.4.jar",
+      "hashes": {
+        "sha512": "9bc33b36d7127584a531621772b94b771706a15800fa461e26f82d2e800fc6bd495879c90ffe7f663a738a287f733ad50bd1c32fa0b4750696e1348f87dcb6a2",
+        "sha1": "b29bc86ba71ae678b152e293b27872f373028ffc"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/10116/142/retroiris-1.0.4.jar"
+      ],
+      "fileSize": 1236041,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
     }
   ]
 }

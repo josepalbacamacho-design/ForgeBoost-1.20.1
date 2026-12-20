@@ -6,6 +6,9 @@
 |---|---|---|
 | Embeddium | Renderizado y FPS | No usar con Sodium, Rubidium u OptiFine |
 | Cloth Config API | Biblioteca de configuración para mods compatibles | Solo cliente en este pack; Forge 1.20.1 |
+| OptiCore | Panel y configuración centralizada de optimizaciones | Solo cliente; Forge 1.20.1 |
+| RetroIris | Backports de Iris/Sodium y optimizaciones de shaders | Oculus + Embeddium; solo cliente |
+| ShadowLOD | LOD de entidades, sombras y renderizado | Cliente y servidor; Embeddium/Oculus opcionales |
 
 | Entity Culling | Oculta entidades no visibles | Solo cliente; no afecta la simulación del servidor |
 | ImmediatelyFast | Optimiza GUI, partículas y renderizado inmediato | Solo cliente |
@@ -28,6 +31,7 @@
 | FastWorkbench | Optimiza mesas de trabajo | Placebo |
 | Placebo | Biblioteca para los dos mods anteriores | Dependencia |
 | Packet Fixer | Corrige paquetes demasiado grandes | Validar con el servidor concreto |
+| OptiLoad | Cachea partes lentas del arranque y carga | Cliente y servidor; Forge 47+ |
 
 ## Solo servidor
 

@@ -330,5 +330,63 @@
         "optional"
       ]
     ]
+  },
+  {
+    "name": "OptiLoad",
+    "slug": "optiload",
+    "version": "1.5.15",
+    "version_id": "9933935",
+    "side": "both",
+    "required": "required",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/optiload",
+    "dependencies": []
+  },
+  {
+    "name": "OptiCore",
+    "slug": "opticore",
+    "version": "1.0.0",
+    "version_id": "9807640",
+    "side": "client",
+    "required": "required",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/opticore",
+    "dependencies": []
+  },
+  {
+    "name": "ShadowLOD",
+    "slug": "shadowlod",
+    "version": "1.0.0",
+    "version_id": "9262635",
+    "side": "both",
+    "required": "required",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/shadowlod",
+    "dependencies": [
+      [
+        "sk9rgfiA",
+        "optional"
+      ],
+      [
+        "GchcoXML",
+        "optional"
+      ]
+    ]
+  },
+  {
+    "name": "RetroIris",
+    "slug": "retroiris",
+    "version": "1.0.4",
+    "version_id": "10116142",
+    "side": "client",
+    "required": "required",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/retroiris",
+    "dependencies": [
+      [
+        "sk9rgfiA",
+        "optional"
+      ],
+      [
+        "GchcoXML",
+        "optional"
+      ]
+    ]
   }
 ]
