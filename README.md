@@ -10,7 +10,7 @@ Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marc
 
 ## Núcleo incluido
 
-- **Cliente/FPS:** Embeddium, TexTrue's Embeddium Options, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, BadOptimizations, Remove Reloading Screen y Saturn.
+- **Cliente/FPS:** Embeddium, Cloth Config API, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, BadOptimizations, Remove Reloading Screen y Saturn.
 - **Memoria y carga:** ModernFix, FerriteCore y Saturn. AllTheLeaks queda como complemento externo recomendado.
 - **Servidor/TPS:** AI Improvements, Radium, Alternate Current, Clumps, FastFurnace, FastWorkbench, Let Me Despawn, Ksyxis y Packet Fixer.
 - **Compatibilidad:** Placebo, MidnightLib, Almanac y Kotlin for Forge según el mod que los necesite.
@@ -18,7 +18,7 @@ Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marc
 
 ## Decisiones de compatibilidad
 
-- No se incluyen **Sodium Extra** ni **Reese's Sodium Options**: no tienen una versión Forge 1.20.1 válida para esta base. Se usa **TexTrue's Embeddium Options**.
+- No se incluyen **Sodium Extra** ni **Reese's Sodium Options**: no tienen una versión Forge 1.20.1 válida para esta base. Se incluye **Cloth Config API** como biblioteca de configuración para mods compatibles.
 - No mezclar **Embeddium** con Sodium, Rubidium u OptiFine.
 - No mezclar **Radium** con Canary. Este pack elige Radium para la optimización de lógica del servidor.
 - **Oculus** y **GGTU** son opcionales. Si se activan, deben instalarse juntos con Embeddium y solo en el cliente.

@@ -19,19 +19,14 @@
     ]
   },
   {
-    "name": "TexTrue's Embeddium Options",
-    "slug": "textrues-embeddium-options",
-    "version": "0.1.5+mc1.20.1",
-    "version_id": "r66v9j9a",
+    "name": "Cloth Config API",
+    "slug": "cloth-config",
+    "version": "11.1.165+forge",
+    "version_id": "XDxq18VI",
     "side": "client",
     "required": "required",
-    "url": "https://modrinth.com/mod/textrues-embeddium-options",
-    "dependencies": [
-      [
-        "sk9rgfiA",
-        "required"
-      ]
-    ]
+    "url": "https://modrinth.com/mod/cloth-config",
+    "dependencies": []
   },
   {
     "name": "Oculus",

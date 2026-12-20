@@ -5,7 +5,8 @@
 | Mod | Función | Dependencias / notas |
 |---|---|---|
 | Embeddium | Renderizado y FPS | No usar con Sodium, Rubidium u OptiFine |
-| TexTrue's Embeddium Options | Menús y opciones de Embeddium | Reemplaza Sodium Extra/Reese's Sodium Options |
+| Cloth Config API | Biblioteca de configuración para mods compatibles | Solo cliente en este pack; Forge 1.20.1 |
+
 | Entity Culling | Oculta entidades no visibles | Solo cliente; no afecta la simulación del servidor |
 | ImmediatelyFast | Optimiza GUI, partículas y renderizado inmediato | Solo cliente |
 | Dynamic FPS | Reduce consumo cuando la ventana no está activa | Solo cliente |
