@@ -298,6 +298,21 @@
         "client": "required",
         "server": "required"
       }
+    },
+    {
+      "path": "mods/§lE-LITEshaders5.1.5.zip",
+      "hashes": {
+        "sha512": "4731a5db247262862d6ccc004cae48ce1cb9add35b8463dc2b3fd733d74214b333c5a557f368a23b653ddea0afe47ed64193e2a84bed2aa2bc2d727be6f2bc44",
+        "sha1": "c916e7ea5af73943d129e6d8c84f7c78f03ff1ba"
+      },
+      "downloads": [
+        "https://raw.githubusercontent.com/josepalbacamacho-design/ForgeBoost-1.20.1/master/mods/%C2%A7lE-LITEshaders5.1.5.zip"
+      ],
+      "fileSize": 548995,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
     }
   ]
 }

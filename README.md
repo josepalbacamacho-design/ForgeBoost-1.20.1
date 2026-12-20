@@ -4,7 +4,7 @@ Modpack público de **rendimiento para Minecraft Java 1.20.1 + Forge**, diseñad
 
 ## Instalación
 
-Descarga el archivo [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete físico contiene los 26 JAR, incluidos **AI Improvements** y **Saturn**. También se conserva `modrinth.index.json` como manifiesto reproducible. El pack requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**.
+Descarga el archivo [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete físico contiene los 26 JAR, incluidos **AI Improvements** y **Saturn**. También incluye opcionalmente el shader **§lE-LITEshaders5.1.5.zip** directamente en `mods/`, junto a los JAR, para que cada usuario pueda moverlo a la carpeta de shaders de su launcher. También se conserva `modrinth.index.json` como manifiesto reproducible. El pack requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**.
 
 Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marcados como `server` no deben copiarse al cliente. El manifiesto ya declara estas restricciones mediante `env.client` y `env.server`.
 
