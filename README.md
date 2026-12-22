@@ -4,17 +4,17 @@ Modpack público de **rendimiento para Minecraft Java 1.20.1 + Forge**, diseñad
 
 ## Instalación
 
-Descarga [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete contiene **33 JAR de mods** dentro de `mods/`. Ya no incluye shaders; cada usuario puede instalar sus shaders por separado si los necesita.
+Descarga [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete contiene **32 JAR de mods** dentro de `mods/`. No incluye shaders; cada usuario puede instalarlos por separado si los necesita.
 
 Requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**. Los mods marcados como `client` no deben copiarse al servidor dedicado; los marcados como `server` no deben copiarse al cliente. El manifiesto declara estas restricciones en `env.client` y `env.server`.
 
 ## Núcleo incluido
 
-- **FPS/renderizado:** Embeddium, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, FPS Reducer, BadOptimizations, Remove Reloading Screen, OptiCore, RetroIris, ShadowLOD, Fast IP Ping y Saturn.
+- **FPS/renderizado:** Embeddium, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, FPS Reducer, BadOptimizations, Remove Reloading Screen, OptiCore, ShadowLOD, Fast IP Ping y Saturn.
 - **Carga/arranque:** ModernFix, OptiLoad, Smooth Boot (Reloaded), LightSpeedRe, FerriteCore y Memory Leak Fix.
 - **Servidor/TPS:** ServerCore, Radium, AI Improvements, Alternate Current, Clumps, FastFurnace, FastWorkbench, Let Me Despawn, Ksyxis, ShadowLOD y Saturn.
 - **Bibliotecas:** Cloth Config API, MidnightLib, Placebo, Almanac y Kotlin for Forge.
-- **Shaders:** No se incluye ningún shader. Oculus y ForgeGGTU tampoco forman parte del pack.
+- **Shaders:** No se incluye ningún shader. Oculus, ForgeGGTU y RetroIris no forman parte del pack.
 
 ## Decisiones de compatibilidad
 
@@ -23,11 +23,11 @@ Requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**. Los mods marcados c
 - **FastFurnace** y **FastWorkbench** requieren **Placebo**; **Cull Leaves** requiere **MidnightLib**; **Let Me Despawn** requiere **Almanac**.
 - **FPS Reducer** y **Dynamic FPS** se solapan al reducir el consumo cuando el cliente está inactivo. FPS Reducer se añadió por solicitud explícita; si ambos throttling resultan redundantes, se puede desactivar uno desde su configuración.
 - **Smooth Boot Reloaded**, **OptiLoad** y **LightSpeedRe** optimizan la carga desde mecanismos diferentes. Sus metadatos Forge 1.20.1 no declaran incompatibilidades duras ni dependencias obligatorias entre ellos.
-- Entity Culling, Memory Leak Fix y el resto de mods aparecen una sola vez; no se duplican archivos ni proyectos.
+- Entity Culling y Memory Leak Fix aparecen una sola vez; no se duplican archivos ni proyectos.
 
 ## Mods examinados pero no incluidos
 
-**Noisium/NoisiumForked**, **Monkism Accelerated**, **VoidEngine**, **Adaptive Optimization** y **AllTheLeaks** permanecen fuera del núcleo actual por conflicto, falta de verificación completa o necesidad de una prueba de regresión adicional. Oculus, ForgeGGTU y Packet Fixer fueron retirados por decisión del pack.
+**RetroIris**, **Noisium/NoisiumForked**, **Monkism Accelerated**, **VoidEngine**, **Adaptive Optimization** y **AllTheLeaks** permanecen fuera del núcleo actual por decisión, conflicto, falta de verificación completa o necesidad de una prueba de regresión adicional. Oculus, ForgeGGTU y Packet Fixer también fueron retirados por decisión del pack.
 
 ## Pruebas recomendadas
 

@@ -320,20 +320,6 @@
     ]
   },
   {
-    "name": "retroiris-1.0.4",
-    "file": "retroiris-1.0.4.jar",
-    "side": "client",
-    "env": {
-      "client": "required",
-      "server": "unsupported"
-    },
-    "sha1": "b29bc86ba71ae678b152e293b27872f373028ffc",
-    "sha512": "9bc33b36d7127584a531621772b94b771706a15800fa461e26f82d2e800fc6bd495879c90ffe7f663a738a287f733ad50bd1c32fa0b4750696e1348f87dcb6a2",
-    "downloads": [
-      "https://edge.forgecdn.net/files/10116/142/retroiris-1.0.4.jar"
-    ]
-  },
-  {
     "name": "fast-ip-ping-v1.0.13-mc1.20.4-forge",
     "file": "fast-ip-ping-v1.0.13-mc1.20.4-forge.jar",
     "side": "client",

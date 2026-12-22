@@ -334,21 +334,6 @@
       }
     },
     {
-      "path": "mods/retroiris-1.0.4.jar",
-      "hashes": {
-        "sha512": "9bc33b36d7127584a531621772b94b771706a15800fa461e26f82d2e800fc6bd495879c90ffe7f663a738a287f733ad50bd1c32fa0b4750696e1348f87dcb6a2",
-        "sha1": "b29bc86ba71ae678b152e293b27872f373028ffc"
-      },
-      "downloads": [
-        "https://edge.forgecdn.net/files/10116/142/retroiris-1.0.4.jar"
-      ],
-      "fileSize": 1236041,
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      }
-    },
-    {
       "path": "mods/fast-ip-ping-v1.0.13-mc1.20.4-forge.jar",
       "hashes": {
         "sha512": "5fb25354b3f1a62cbdd0c50fe5e8bbf3e9642e373e284503de299aab707b4fd5f30569cb5d1e9a3fd1676927ca91718431feee9ee115f8b1baa0c374832b7993",

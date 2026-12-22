@@ -7,7 +7,6 @@
 | Embeddium | Renderizado y FPS | No usar con Sodium, Rubidium u OptiFine |
 | Cloth Config API | Biblioteca de configuración | Forge 1.20.1; se conserva como biblioteca del pack |
 | OptiCore | Panel y configuración de optimizaciones | Solo cliente; Forge 1.20.1 |
-| RetroIris | Compatibilidad/optimización de shaders | Embeddium; el cargador de shaders se instala aparte |
 | ShadowLOD | LOD de entidades, sombras y renderizado | Cliente y servidor; Embeddium/Oculus opcionales |
 | Entity Culling | Oculta entidades no visibles | Solo cliente |
 | Cull Leaves | Renderizado eficiente de hojas | Requiere MidnightLib |
@@ -53,14 +52,16 @@
 - **MidnightLib:** necesaria para Cull Leaves.
 - **Placebo:** necesaria para FastFurnace y FastWorkbench.
 
-## Fuera por conflicto o falta de verificación
+## Fuera por decisión, conflicto o falta de verificación
 
-- Sodium Extra, Reese's Sodium Options, Rubidium y OptiFine: no se combinan con Embeddium en este pack.
-- Canary: no se combina con Radium.
-- NoisiumForked y Monkism Accelerated: sin build Forge 1.20.1 oficial y verificable para este conjunto.
-- VoidEngine y sus dependencias KubeJS, Architectury API y Rhino: retirados por decisión del pack.
-- Oculus, ForgeGGTU y Packet Fixer: retirados por decisión del pack.
-- Entity Culling y Memory Leak Fix ya están incluidos una sola vez; no volver a agregarlos.
+- RetroIris fue retirado del pack por solicitud.
+- No se incluyen shaders, Oculus ni ForgeGGTU.
+- Sodium Extra, Reese's Sodium Options, Rubidium y OptiFine no se combinan con Embeddium.
+- Canary no se combina con Radium.
+- NoisiumForked y Monkism Accelerated no tienen una build Forge 1.20.1 oficial y verificable para este conjunto.
+- VoidEngine y sus dependencias KubeJS, Architectury API y Rhino fueron retirados.
+- Packet Fixer fue retirado.
+- Entity Culling y Memory Leak Fix están incluidos una sola vez; no deben duplicarse.
 
 ## Revisión de solapamientos
 
