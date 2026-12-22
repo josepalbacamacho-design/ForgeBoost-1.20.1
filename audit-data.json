@@ -344,5 +344,25 @@
         "optional"
       ]
     ]
+  },
+  {
+    "name": "Fast IP Ping",
+    "slug": "fast-ip-ping",
+    "version": "v1.0.13-mc1.20.4-forge",
+    "version_id": "r8NGntOX",
+    "side": "client",
+    "required": "required",
+    "url": "https://modrinth.com/mod/fast-ip-ping",
+    "dependencies": []
+  },
+  {
+    "name": "ServerCore",
+    "slug": "servercore",
+    "version": "1.5.2+1.20.1",
+    "version_id": "rx1c7m6q",
+    "side": "server",
+    "required": "required",
+    "url": "https://modrinth.com/mod/servercore",
+    "dependencies": []
   }
 ]

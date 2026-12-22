@@ -11,6 +11,7 @@
 | ShadowLOD | LOD de entidades, sombras y renderizado | Cliente y servidor; Embeddium/Oculus opcionales |
 
 | Entity Culling | Oculta entidades no visibles | Solo cliente; no afecta la simulación del servidor |
+| Fast IP Ping | Evita búsquedas DNS inversas al hacer ping a IPs literales | Solo cliente; sin dependencias |
 | ImmediatelyFast | Optimiza GUI, partículas y renderizado inmediato | Solo cliente |
 | Dynamic FPS | Reduce consumo cuando la ventana no está activa | Solo cliente |
 | BadOptimizations | Ajustes generales de cliente | Solo cliente |
@@ -29,6 +30,7 @@
 | FastWorkbench | Optimiza mesas de trabajo | Placebo |
 | Placebo | Biblioteca para los dos mods anteriores | Dependencia |
 | OptiLoad | Cachea partes lentas del arranque y carga | Cliente y servidor; Forge 47+ |
+| ServerCore | Optimización de ticks y rendimiento del servidor | Solo servidor; sin dependencias |
 
 ## Solo servidor
 
