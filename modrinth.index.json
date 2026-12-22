@@ -289,21 +289,6 @@
       "fileSize": 92319
     },
     {
-      "path": "mods/§lE-LITEshaders5.1.5.zip",
-      "hashes": {
-        "sha512": "4731a5db247262862d6ccc004cae48ce1cb9add35b8463dc2b3fd733d74214b333c5a557f368a23b653ddea0afe47ed64193e2a84bed2aa2bc2d727be6f2bc44",
-        "sha1": "c916e7ea5af73943d129e6d8c84f7c78f03ff1ba"
-      },
-      "downloads": [
-        "https://raw.githubusercontent.com/josepalbacamacho-design/ForgeBoost-1.20.1/master/mods/%C2%A7lE-LITEshaders5.1.5.zip"
-      ],
-      "fileSize": 548995,
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      }
-    },
-    {
       "path": "mods/optiload-1.5.15-forge-47.4.22-1.20.1.jar",
       "hashes": {
         "sha512": "e50b5899e51d9f7ba72fdcd00836ad49bc467c96dbc04e644e50b7f2fce1e24e86120b46d31cf746d4773a34545b4d22fba24a99b7dfc725317f906215d5fbb8",

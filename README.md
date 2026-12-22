@@ -4,7 +4,7 @@ Modpack público de **rendimiento para Minecraft Java 1.20.1 + Forge**, diseñad
 
 ## Instalación
 
-Descarga [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete contiene **33 JAR** y el shader **§lE-LITEshaders5.1.5.zip** dentro de `mods/`, junto al resto de archivos. El shader se puede mover manualmente a la carpeta de shaders del launcher.
+Descarga [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete contiene **33 JAR de mods** dentro de `mods/`. Ya no incluye shaders; cada usuario puede instalar sus shaders por separado si los necesita.
 
 Requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**. Los mods marcados como `client` no deben copiarse al servidor dedicado; los marcados como `server` no deben copiarse al cliente. El manifiesto declara estas restricciones en `env.client` y `env.server`.
 
@@ -14,7 +14,7 @@ Requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**. Los mods marcados c
 - **Carga/arranque:** ModernFix, OptiLoad, Smooth Boot (Reloaded), LightSpeedRe, FerriteCore y Memory Leak Fix.
 - **Servidor/TPS:** ServerCore, Radium, AI Improvements, Alternate Current, Clumps, FastFurnace, FastWorkbench, Let Me Despawn, Ksyxis, ShadowLOD y Saturn.
 - **Bibliotecas:** Cloth Config API, MidnightLib, Placebo, Almanac y Kotlin for Forge.
-- **Shaders:** Oculus y ForgeGGTU no forman parte del pack. RetroIris permanece como complemento opcional de Embeddium; el cargador de shaders se instala aparte.
+- **Shaders:** No se incluye ningún shader. Oculus y ForgeGGTU tampoco forman parte del pack.
 
 ## Decisiones de compatibilidad
 
