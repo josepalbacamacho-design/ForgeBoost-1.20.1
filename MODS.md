@@ -25,6 +25,7 @@
 |---|---|---|
 | ModernFix | Memoria, carga y correcciones | Instalar en ambos lados |
 | FerriteCore | Reduce uso de memoria | Instalar en ambos lados |
+| Memory Leak Fix | Corrige fugas de memoria conocidas | Cliente y servidor; Forge 1.20.1 |
 | Clumps | Agrupa orbes de experiencia | Ambos lados |
 | FastFurnace | Optimiza hornos | Placebo |
 | FastWorkbench | Optimiza mesas de trabajo | Placebo |

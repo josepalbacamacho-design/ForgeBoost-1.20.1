@@ -4,14 +4,14 @@ Modpack público de **rendimiento para Minecraft Java 1.20.1 + Forge**, diseñad
 
 ## Instalación
 
-Descarga el archivo [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete físico contiene los 29 JAR, incluidos **AI Improvements** y **Saturn**. También incluye opcionalmente el shader **§lE-LITEshaders5.1.5.zip** directamente en `mods/`, junto a los JAR, para que cada usuario pueda moverlo a la carpeta de shaders de su launcher. También se conserva `modrinth.index.json` como manifiesto reproducible. El pack requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**.
+Descarga el archivo [`ForgeBoost-1.0.0.mrpack`](./ForgeBoost-1.0.0.mrpack) y ábrelo con un launcher compatible con Modrinth. El paquete físico contiene los 30 JAR, incluidos **AI Improvements** y **Saturn**. También incluye opcionalmente el shader **§lE-LITEshaders5.1.5.zip** directamente en `mods/`, junto a los JAR, para que cada usuario pueda moverlo a la carpeta de shaders de su launcher. También se conserva `modrinth.index.json` como manifiesto reproducible. El pack requiere **Minecraft 1.20.1**, **Forge 47.x** y **Java 17**.
 
 Los mods marcados como `client` no deben copiarse al servidor dedicado. Los marcados como `server` no deben copiarse al cliente. El manifiesto ya declara estas restricciones mediante `env.client` y `env.server`.
 
 ## Núcleo incluido
 
 - **Cliente/FPS:** Embeddium, Cloth Config API, OptiCore, RetroIris, ShadowLOD, Fast IP Ping, ImmediatelyFast, Entity Culling, Cull Leaves, Dynamic FPS, BadOptimizations, Remove Reloading Screen y Saturn.
-- **Memoria y carga:** ModernFix, FerriteCore y Saturn. AllTheLeaks queda como complemento externo recomendado.
+- **Memoria y carga:** ModernFix, FerriteCore, Memory Leak Fix y Saturn. AllTheLeaks queda como complemento externo recomendado.
 - **Servidor/TPS:** OptiLoad, ShadowLOD, ServerCore, AI Improvements, Radium, Alternate Current, Clumps, FastFurnace, FastWorkbench, Let Me Despawn, Ksyxis y Packet Fixer.
 - **Compatibilidad:** Placebo, MidnightLib, Almanac y Kotlin for Forge según el mod que los necesite.
 - **Shaders:** Oculus y ForgeGGTU fueron retirados del pack. RetroIris permanece como complemento opcional de Embeddium, pero sus funciones de shaders requieren instalar un cargador compatible aparte.
