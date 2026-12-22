@@ -29,40 +29,6 @@
     "dependencies": []
   },
   {
-    "name": "Oculus",
-    "slug": "oculus",
-    "version": "1.20.1-1.8.0",
-    "version_id": "iQ1SwGc3",
-    "side": "client",
-    "required": "optional",
-    "url": "https://modrinth.com/mod/oculus",
-    "dependencies": [
-      [
-        "sk9rgfiA",
-        "required"
-      ]
-    ]
-  },
-  {
-    "name": "GGTU",
-    "slug": "ggtu",
-    "version": "1.2.4+mc1.20.1",
-    "version_id": "n9K43vEy",
-    "side": "client",
-    "required": "optional",
-    "url": "https://modrinth.com/mod/ggtu",
-    "dependencies": [
-      [
-        "GchcoXML",
-        "required"
-      ],
-      [
-        "sk9rgfiA",
-        "required"
-      ]
-    ]
-  },
-  {
     "name": "ModernFix",
     "slug": "modernfix",
     "version": "5.28.9+mc1.20.1",
@@ -165,16 +131,6 @@
     "side": "both",
     "required": "required",
     "url": "https://modrinth.com/mod/placebo",
-    "dependencies": []
-  },
-  {
-    "name": "Packet Fixer",
-    "slug": "packet-fixer",
-    "version": "3.3.2",
-    "version_id": "9F4NGhGR",
-    "side": "both",
-    "required": "required",
-    "url": "https://modrinth.com/mod/packet-fixer",
     "dependencies": []
   },
   {

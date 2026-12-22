@@ -7,7 +7,7 @@
 | Embeddium | Renderizado y FPS | No usar con Sodium, Rubidium u OptiFine |
 | Cloth Config API | Biblioteca de configuración para mods compatibles | Solo cliente en este pack; Forge 1.20.1 |
 | OptiCore | Panel y configuración centralizada de optimizaciones | Solo cliente; Forge 1.20.1 |
-| RetroIris | Backports de Iris/Sodium y optimizaciones de shaders | Oculus + Embeddium; solo cliente |
+| RetroIris | Backports de Iris/Sodium y optimizaciones de shaders | Embeddium; el cargador de shaders se instala aparte; solo cliente |
 | ShadowLOD | LOD de entidades, sombras y renderizado | Cliente y servidor; Embeddium/Oculus opcionales |
 
 | Entity Culling | Oculta entidades no visibles | Solo cliente; no afecta la simulación del servidor |
@@ -17,8 +17,6 @@
 | Cull Leaves | Renderizado eficiente de hojas | MidnightLib |
 | Remove Reloading Screen | Evita pantalla de recarga innecesaria | Solo cliente |
 | Saturn | Optimización de memoria y reducción de asignaciones | Cliente y servidor |
-| Oculus (opcional) | Shaders | Embeddium; solo cliente |
-| GGTU (opcional) | Upscaling/frame generation con shaders | Embeddium + Oculus; solo cliente |
 
 ## Cliente y servidor
 
@@ -30,7 +28,6 @@
 | FastFurnace | Optimiza hornos | Placebo |
 | FastWorkbench | Optimiza mesas de trabajo | Placebo |
 | Placebo | Biblioteca para los dos mods anteriores | Dependencia |
-| Packet Fixer | Corrige paquetes demasiado grandes | Validar con el servidor concreto |
 | OptiLoad | Cachea partes lentas del arranque y carga | Cliente y servidor; Forge 47+ |
 
 ## Solo servidor
@@ -51,7 +48,7 @@
 
 ## Fuera por conflicto o falta de verificación
 
-- Sodium Extra y Reese's Sodium Options: pertenecen al ecosistema Sodium y no tienen build Forge 1.20.1 válida para este pack.
+- Sodium Extra y Reese's Sodium Options: pertenecen al ecosistema Sodium y no tienen build Forge 1.20.1 válida para este pack. Oculus, ForgeGGTU y Packet Fixer fueron retirados por decisión del pack.
 - Rubidium y OptiFine: no se combinan con Embeddium.
 - Canary: no se combina con Radium.
 - NoisiumForked y Monkism Accelerated: no se incluyen sin una build Forge 1.20.1 oficial y verificable.

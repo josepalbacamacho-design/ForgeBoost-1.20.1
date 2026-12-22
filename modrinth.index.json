@@ -36,28 +36,6 @@
       }
     },
     {
-      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
-      "hashes": {
-        "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
-        "sha1": "984f774e71790deaec674c7587bd24e0711871b2"
-      },
-      "env": {
-        "client": "optional",
-        "server": "unsupported"
-      }
-    },
-    {
-      "path": "mods/ForgeGGTU-1.2.4+mc1.20.1.jar",
-      "hashes": {
-        "sha512": "02ed2af6763bec0e7226564028b628b4c0dbc87c848333b02398f755381ca93acbd10944bb599c52106ff5cb37670f4e3d13e94882f4336aade75ed5a8f91ad7",
-        "sha1": "6d631a1aa9e80f439ab52204988245c27ace8b16"
-      },
-      "env": {
-        "client": "optional",
-        "server": "unsupported"
-      }
-    },
-    {
       "path": "mods/modernfix-forge-5.28.9+mc1.20.1.jar",
       "hashes": {
         "sha512": "3030c924c9b059fe7154c06d4c6c061eb152c5c543207cdf1e884775aac34842b8c2d279abf13e97a077a2835b845efddc717f11d6f134c99d5335d120754026",
@@ -150,17 +128,6 @@
       "hashes": {
         "sha512": "c23990465e26336f476c3b05a897bcf0c8660ae7338756b325f6bf81d0dee34b609474c62293f394acac818637ab03f92c776d104c8b8e86f3786395f5c4d623",
         "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      }
-    },
-    {
-      "path": "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
-      "hashes": {
-        "sha512": "916501acefab2a33f7b5438375dec0c3d523975d82c807c98496227c107c1efd57c95d9e1501d657513324a9ad617eb8ef7e963921263389af896da55dc707a9",
-        "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0"
       },
       "env": {
         "client": "required",
